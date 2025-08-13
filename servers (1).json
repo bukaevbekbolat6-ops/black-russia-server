@@ -1,0 +1,28 @@
+[
+  {
+    "online": "0",
+    "maxonline": "1300",
+    "color": "FF0F00",
+    "x2": "true",
+    "key": "1424",
+    "name": "BLADE RUSSIA | RED",
+    "firstname": "RED",
+    "secondname": "",
+    "url": "f0913088.xsph.ru",
+    "ip": "94.198.51.12",
+    "port": "1638"
+  },
+  {
+    "online": "1000",
+    "maxonline": "1000",
+    "color": "0000FF",
+    "x2": "true",
+    "key": "1424",
+    "name": "BLACK RUSSIA | TEST",
+    "firstname": "TEST",
+    "secondname": "",
+    "url": "f0913088.xsph.ru",
+    "ip": "94.198.51.12",
+    "port": "1638"
+  }
+]
